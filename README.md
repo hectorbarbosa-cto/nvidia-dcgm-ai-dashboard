@@ -4,7 +4,7 @@ Most GPU dashboards tell you the GPU is *busy*. This one tells you whether it's 
 **useful AI work**, what it **costs**, and whether the hardware is **degrading**.
 Built to run 100B+ parameter LLMs on self-hosted hardware, and battle-tested there.
 
-> **Grafana.com catalog:** _pending publication — ID will be linked here_
+> **Grafana.com catalog:** [dashboard 25526](https://grafana.com/grafana/dashboards/25526/)
 
 <!-- Uncomment when screenshots land:
 ![Dashboard overview](screenshots/overview.png)
@@ -39,10 +39,11 @@ Header stats · 1 Utilization & load (heatmaps + engines) · 2 VRAM (used/free/r
 
 ## Import
 
-1. Grab [`dashboard.json`](dashboard.json) — it is packaged for sharing, so the
-   import screen will prompt you for your Prometheus datasource.
-2. Grafana → Dashboards → New → Import → upload the JSON → pick your datasource.
-3. Multi-GPU works out of the box: the `GPU (UUID)` variable is multi-select with *All*.
+- **By ID (easiest):** Grafana → Dashboards → New → Import → paste **`25526`** →
+  pick your Prometheus datasource.
+- **From this repo:** grab [`dashboard.json`](dashboard.json) — it is packaged for
+  sharing, so the import screen will prompt you for your datasource.
+- Multi-GPU works out of the box: the `GPU (UUID)` variable is multi-select with *All*.
 
 ## Author
 
